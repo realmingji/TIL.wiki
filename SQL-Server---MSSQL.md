@@ -1,6 +1,4 @@
-# 📌 [SQL Server / MSSQL]
-
-## 동적 SQL (Dynamic SQL)
+# 📌 동적 SQL (Dynamic SQL)
 
 ### 📖 개념
 - **언제** : 검색 조건/컬럼/테이블명이 상황에 따라 바뀔 때  
@@ -9,7 +7,7 @@
 
 ---
 
-### 📝 예시
+### 📝 코
 
 ##### 1) 테이블명 동적 변경
 ```sql
@@ -67,6 +65,8 @@ EXEC sp_executesql @sql;
 
 ### 🚀 실행 방법
 
-##### 1) EXEC(@sql)
+##### `1) EXEC(@sql)` -- 생성된 SQL 실행
 
-##### 2) EXEC sp_executesql
+##### `2) EXEC sp_executesql` -- 생성된 SQL 실행
+
+##### `3) PRINT @sql;` -- 생성된 SQL 확인
