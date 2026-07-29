@@ -1,4 +1,4 @@
-# Vue3 KeepAlive 탭에서 폴링을 관리하는 방법
+# KeepAlive 탭에서 폴링을 관리하는 방법
 
 * 업무 분류: MES 화면 상태 조회
 * 기술 분류: Vue3, KeepAlive, 생명주기, 폴링
