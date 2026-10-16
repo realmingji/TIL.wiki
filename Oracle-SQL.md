@@ -10,6 +10,7 @@ WHERE T.CATEGORY_ID = 'A001'
       TO_DATE('2026-09', 'YYYY-MM'), 1
   )
 GROUP BY TO_CHAR(T.CREATED_AT, 'YYYY-MM');</span></code></pre><h3><span>쿼리 설명</span></h3>
+
 구문 | 역할
 -- | --
 TO_CHAR(CREATED_AT, 'YYYY-MM') | 날짜를 연-월 문자열로 변환
