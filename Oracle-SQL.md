@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span><span>[Oracle SQL]</span> 특정 월 데이터 조회 및 월별 집계</span></h1><h2><span>1. 학습 목표</span></h2><p><span>Oracle SQL에서 날짜 함수를 활용하여 특정 월의 데이터를 조회하고, 월별 수량을 집계하는 방법을 학습한다.</span></p><p><strong><span>핵심 개념</span></strong></p><ul><li><p><code><span>TO_CHAR()</span></code><span> : 날짜를 원하는 문자열 형식으로 변환</span></p></li><li><p><code><span>TO_DATE()</span></code><span> : 문자열을 날짜 타입으로 변환</span></p></li><li><p><code><span>ADD_MONTHS()</span></code><span> : 날짜에 개월 수 더하기</span></p></li><li><p><code><span>SUM()</span></code><span> : 수치 합계 계산</span></p></li><li><p><code><span>GROUP BY</span></code><span> : 동일한 기준으로 데이터 그룹화</span></p></li></ul><h2><span>2. 최종 SQL 쿼리</span></h2><pre><code><span>SELECT
+<!--StartFragment--><html><head></head><body><h1><span>특정 월 데이터 조회 및 월별 집계</span></h1><h2><span>1. 학습 목표</span></h2><p><span>Oracle SQL에서 날짜 함수를 활용하여 특정 월의 데이터를 조회하고, 월별 수량을 집계하는 방법을 학습한다.</span></p><p><strong><span>핵심 개념</span></strong></p><ul><li><p><code><span>TO_CHAR()</span></code><span> : 날짜를 원하는 문자열 형식으로 변환</span></p></li><li><p><code><span>TO_DATE()</span></code><span> : 문자열을 날짜 타입으로 변환</span></p></li><li><p><code><span>ADD_MONTHS()</span></code><span> : 날짜에 개월 수 더하기</span></p></li><li><p><code><span>SUM()</span></code><span> : 수치 합계 계산</span></p></li><li><p><code><span>GROUP BY</span></code><span> : 동일한 기준으로 데이터 그룹화</span></p></li></ul><h2><span>2. 최종 SQL 쿼리</span></h2><pre><code><span>SELECT
     TO_CHAR(T.CREATED_AT, 'YYYY-MM') AS TARGET_MONTH,
     SUM(T.QUANTITY) AS TOTAL_QTY
 FROM SAMPLE_TABLE T
